@@ -1,5 +1,5 @@
 # IRMICS - IEEE Recruitment Management & Intelligent Candidate Support System
-## What is this?  
+## What is IRMICS?  
 IRMICS s a web-based Recruitment Management and Intelligent Candidate Support
 System that centralizes applicant information, streamlines interview activities, maintains historical OC
 records and assists recruitment teams in evaluating candidates.  
